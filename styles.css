@@ -327,6 +327,10 @@ footer {
   gap: 1rem;
 }
 
+.project-card + .project-card {
+  margin-top: 1.5rem;
+}
+
 .project-card-header {
   display: flex;
   justify-content: space-between;
@@ -388,14 +392,19 @@ footer {
   justify-content: flex-end;
 }
 
-.project-link-disabled {
+.project-link {
   font-family: var(--font-mono);
   font-size: 0.78rem;
   letter-spacing: 0.05em;
-  color: var(--color-accent);
-  border-bottom: 1px solid var(--color-accent);
+  color: var(--color-text);
+  text-decoration: none;
+  border-bottom: 1px solid var(--color-text);
   padding-bottom: 0.1rem;
-  opacity: 0.4;
+}
+
+.project-link:hover {
+  color: var(--color-accent);
+  border-bottom-color: var(--color-accent);
 }
 
 .education {
