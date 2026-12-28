@@ -390,6 +390,12 @@ footer {
 .project-footer {
   display: flex;
   justify-content: flex-end;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.project-badge {
+  display: flex;
 }
 
 .project-link {
